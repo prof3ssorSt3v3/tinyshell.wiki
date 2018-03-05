@@ -1,0 +1,1 @@
+How to create Cards in a vertical list or as single items to be animated on to the page one at a time.
